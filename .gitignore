@@ -1,0 +1,38 @@
+# Generated builds and runtime output
+app/
+.build/
+.build-env/
+build/
+dist/
+releases/
+/open-source/
+/recovery/
+__pycache__/
+*.py[cod]
+*.zip
+*.log
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local test evidence and user documents are not project source.
+*.agent-*.md
+*.agent-*.md.lock
+.paperdesk-chat-*
+/*.png
+/*.pdf
+/*测试*.md
+/更新说明-v*.md
+/*评估*.md
+
+# Editors / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Reviewed original source notices may contain upstream build/ directories.
+!licenses/third-party/
+!licenses/third-party/**

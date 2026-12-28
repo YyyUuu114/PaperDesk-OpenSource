@@ -1,0 +1,1100 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "paperdesk",
+      "name": "PaperDesk",
+      "version": "2.4.3",
+      "licenses": [
+        {
+          "expression": "AGPL-3.0-only"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "paperdesk:target",
+        "value": "Windows x64"
+      },
+      {
+        "name": "paperdesk:inventory-evidence",
+        "value": "licenses/THIRD_PARTY_FILES.json"
+      },
+      {
+        "name": "paperdesk:source-index",
+        "value": "licenses/THIRD_PARTY_SOURCES.json"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:@xmldom/xmldom",
+      "name": "@xmldom/xmldom",
+      "version": "0.9.10",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.9.10.tgz",
+          "comment": "Upstream source: xmldom-0.9.10.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ef7578307c925bb45f331e768dbce77351bb8cf95fbbc56d92e4eb210aa8da60"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython",
+      "name": "CPython",
+      "version": "3.14.7",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Python-2.0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.python.org/ftp/python/3.14.7/Python-3.14.7.tar.xz",
+          "comment": "Upstream source: Python-3.14.7.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3b48dac8fb59f62eaa67ac83c1eb12bda1b7a08406dd286e252c11a66be27f81"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-bzip2-1.0.8",
+      "name": "CPython external: bzip2-1.0.8",
+      "version": "bzip2-1.0.8",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/bzip2-1.0.8",
+          "comment": "Upstream source: cpython-source-deps-bzip2-1.0.8.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ab8d1b0cc087c20d4c32c0e4fcf7d0c733a95da12cedc6d63b3f0a9af07427e2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-libffi-3.4.4",
+      "name": "CPython external: libffi-3.4.4",
+      "version": "libffi-3.4.4",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/libffi-3.4.4",
+          "comment": "Upstream source: cpython-source-deps-libffi-3.4.4.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "9d802681adfea27d84cae0487a785fb9caa925bdad44c401b364c59ab2b8edda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-mpdecimal-4.0.0",
+      "name": "CPython external: mpdecimal-4.0.0",
+      "version": "mpdecimal-4.0.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/mpdecimal-4.0.0",
+          "comment": "Upstream source: cpython-source-deps-mpdecimal-4.0.0.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "338fac3fb8cdd60f406b6326431338756f58a8af94229ffd9bf1e7c2b1ad71ca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-tcl-9.0.4.0",
+      "name": "CPython external: tcl-9.0.4.0",
+      "version": "tcl-9.0.4.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/tcl-9.0.4.0",
+          "comment": "Upstream source: cpython-source-deps-tcl-9.0.4.0.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3ac2acd65ddaaac0b2b8df321b558419d21da20bf67ab39149b8248c85f0d214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-tk-9.0.4.1",
+      "name": "CPython external: tk-9.0.4.1",
+      "version": "tk-9.0.4.1",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/tk-9.0.4.1",
+          "comment": "Upstream source: cpython-source-deps-tk-9.0.4.1.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "66048966cfa88989333ff1632f454e10e9248516bb45efda7b4d2ae5a61642cb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-xz-5.2.5",
+      "name": "CPython external: xz-5.2.5",
+      "version": "xz-5.2.5",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/xz-5.2.5",
+          "comment": "Upstream source: cpython-source-deps-xz-5.2.5.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a15c168e39e87d750c3dc766edc7f19bdda57dacf01e509678467eace91ad282"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-zlib-ng-2.2.4",
+      "name": "CPython external: zlib-ng-2.2.4",
+      "version": "zlib-ng-2.2.4",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/zlib-ng-2.2.4",
+          "comment": "Upstream source: cpython-source-deps-zlib-ng-2.2.4.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "00bbd88709bc416cb96160ab61d3e1c8f76e106799af7328d0fe434dc7dd5004"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:cpython-external:-zstd-1.5.7",
+      "name": "CPython external: zstd-1.5.7",
+      "version": "zstd-1.5.7",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/zstd-1.5.7",
+          "comment": "Upstream source: cpython-source-deps-zstd-1.5.7.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f24b52470d12f466e9fa4fcc94e6c530625ada51d7b36de7fdc6ed7e6f499c8e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:dejavu-sans",
+      "name": "DejaVu Sans",
+      "version": "2.37",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "font"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bitstream Vera and DejaVu font terms"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:latex2mathml",
+      "name": "latex2mathml",
+      "version": "3.81.1",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://files.pythonhosted.org/packages/88/db/336c38300e44582752b95842b15a4be8fe656914cf5b02ad1bec53cebceb/latex2mathml-3.81.1.tar.gz",
+          "comment": "Upstream source: latex2mathml-3.81.1.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c95add0c0fcdecad2d70567e0643050d5ea1149fb2e98a5d5792fb1c8eea2ed5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:llvm",
+      "name": "LLVM",
+      "version": "3.6.2",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "University of Illinois/NCSA Open Source License"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://releases.llvm.org/3.6.2/llvm-3.6.2.src.tar.xz",
+          "comment": "Upstream source: llvm-3.6.2.src.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f60dc158bfda6822de167e87275848969f0558b3134892ff54fced87e4667b94"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:mathml-to-latex",
+      "name": "MathML-to-LaTeX",
+      "version": "1.8.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mathml-to-latex/-/mathml-to-latex-1.8.0.tgz",
+          "comment": "Upstream source: mathml-to-latex-1.8.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e11d9f8668df3cfc2f7446f0bfc4b806df60e52b4f922cdef0cd62afda9edcb2"
+            }
+          ]
+        },
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/asnunes/mathml-to-latex/tar.gz/8c103074e8d337aeb0ca1097c610a6f5502655c0",
+          "comment": "Upstream source: mathml-to-latex-1.8.0-source.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e851d6ffe9e008d3297a201654731d699c1034658d58e1b5bf8d749c38d1aab9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:mesa",
+      "name": "Mesa",
+      "version": "11.2.2",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://archive.mesa3d.org/older-versions/11.x/11.2.2/mesa-11.2.2.tar.xz",
+          "comment": "Upstream source: mesa-11.2.2.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:mupdf",
+      "name": "MuPDF",
+      "version": "1.26.12",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "AGPL-3.0-only"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://mupdf.com/downloads/archive/mupdf-1.26.12-source.tar.gz",
+          "comment": "Upstream source: mupdf-1.26.12-source.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6baf910928f404167ba49be6340195dec340795724722b331f5a2143f5aa0d01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:openssl-(cpython-source-dependency)",
+      "name": "OpenSSL (CPython source dependency)",
+      "version": "3.5.7",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/openssl-3.5.7",
+          "comment": "Upstream source: cpython-source-deps-openssl-3.5.7.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ca94e7c6c223d9caf77bb51aac5949186379608ea2a0cad3aa8bdf31856912e9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:pyinstaller",
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "bundled bootloader"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later with PyInstaller bootloader exception"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz",
+          "comment": "Upstream source: pyinstaller-6.22.3.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:pymupdf",
+      "name": "PyMuPDF",
+      "version": "1.26.7",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "AGPL-3.0-only"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://files.pythonhosted.org/packages/48/d6/09b28f027b510838559f7748807192149c419b30cb90e6d5f0cf916dc9dc/pymupdf-1.26.7.tar.gz",
+          "comment": "Upstream source: pymupdf-1.26.7.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "71add8bdc8eb1aaa207c69a13400693f06ad9b927bea976f5d5ab9df0bb489c3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:pyside6-essentials",
+      "name": "PySide6 Essentials",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/pyside-setup-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: pyside-setup-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "099c1a597cf33c1b000e11cf68a0b82d216fb802bf81726efc720394f10c7751"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:qtbase",
+      "name": "qtbase",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Module-specific terms in Qt LICENSES and qt_attribution.json"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: qtbase-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:qtdeclarative",
+      "name": "qtdeclarative",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Module-specific terms in Qt LICENSES and qt_attribution.json"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: qtdeclarative-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "311f3a2603e1973bb59baef9dfa740a376de713157d4782ee043681e889c9260"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:qtimageformats",
+      "name": "qtimageformats",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Module-specific terms in Qt LICENSES and qt_attribution.json"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: qtimageformats-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "0943132b5db8de6b6a7f1d162682173e8763c7ed94e80fd39113292845f67762"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:qtsvg",
+      "name": "qtsvg",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Module-specific terms in Qt LICENSES and qt_attribution.json"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: qtsvg-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:qttranslations",
+      "name": "qttranslations",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Module-specific terms in Qt LICENSES and qt_attribution.json"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: qttranslations-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "85929c0c30d6f273f23bd879bb69803ea17b010ab73cab2f8abf95357f6f6bbb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:shiboken6",
+      "name": "Shiboken6",
+      "version": "6.12.0",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/pyside-setup-everywhere-src-6.12.0.tar.xz",
+          "comment": "Upstream source: pyside-setup-everywhere-src-6.12.0.tar.xz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "099c1a597cf33c1b000e11cf68a0b82d216fb802bf81726efc720394f10c7751"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:sqlite",
+      "name": "SQLite",
+      "version": "3.50.4",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "SQLite public domain dedication"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/python/cpython-source-deps/tar.gz/sqlite-3.50.4.0",
+          "comment": "Upstream source: cpython-source-deps-sqlite-3.50.4.0.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "fb5ab81f27612b0a7b4861ba655906c76dc85ee969e7a4905d2075aff931e8d0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:stix-two-math",
+      "name": "STIX Two Math",
+      "version": "2.11 b159",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "font"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:unicodemathml",
+      "name": "UnicodeMathML",
+      "version": "1.0.7",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/unicodemathml/-/unicodemathml-1.0.7.tgz",
+          "comment": "Upstream source: unicodemathml-1.0.7.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ba5b87d821e75140c6007f1d55f29171a3857dc1eacc81d05c6ac72d778d7686"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:ziafont",
+      "name": "ziafont",
+      "version": "0.11",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://files.pythonhosted.org/packages/f7/7e/a6ced696b3302868183ad56eac4d084bddbe57d757cfddde990e28845cdb/ziafont-0.11.tar.gz",
+          "comment": "Upstream source: ziafont-0.11.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b2a9991948b232640215236efdf603f372403b0e000598971a84cae35880d50c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "paperdesk:ziamath",
+      "name": "ziamath",
+      "version": "0.13",
+      "properties": [
+        {
+          "name": "paperdesk:distribution-role",
+          "value": "runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://files.pythonhosted.org/packages/88/15/d4f6231e568bb49f8340685efe3020077b1f93f2bb4b4e36471367438b91/ziamath-0.13.tar.gz",
+          "comment": "Upstream source: ziamath-0.13.tar.gz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "4f56e9d0b6489f01bcf19c05d68e6da84ed6601d2e1262a62d3a9a7e7c33a171"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "paperdesk",
+      "dependsOn": [
+        "paperdesk:cpython",
+        "paperdesk:latex2mathml",
+        "paperdesk:mathml-to-latex",
+        "paperdesk:mesa",
+        "paperdesk:pyinstaller",
+        "paperdesk:pymupdf",
+        "paperdesk:pyside6-essentials",
+        "paperdesk:unicodemathml",
+        "paperdesk:ziafont",
+        "paperdesk:ziamath"
+      ]
+    },
+    {
+      "ref": "paperdesk:@xmldom/xmldom",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython",
+      "dependsOn": [
+        "paperdesk:cpython-external:-bzip2-1.0.8",
+        "paperdesk:cpython-external:-libffi-3.4.4",
+        "paperdesk:cpython-external:-mpdecimal-4.0.0",
+        "paperdesk:cpython-external:-tcl-9.0.4.0",
+        "paperdesk:cpython-external:-tk-9.0.4.1",
+        "paperdesk:cpython-external:-xz-5.2.5",
+        "paperdesk:cpython-external:-zlib-ng-2.2.4",
+        "paperdesk:cpython-external:-zstd-1.5.7",
+        "paperdesk:openssl-(cpython-source-dependency)",
+        "paperdesk:sqlite"
+      ]
+    },
+    {
+      "ref": "paperdesk:cpython-external:-bzip2-1.0.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-libffi-3.4.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-mpdecimal-4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-tcl-9.0.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-tk-9.0.4.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-xz-5.2.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-zlib-ng-2.2.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:cpython-external:-zstd-1.5.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:dejavu-sans",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:latex2mathml",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:llvm",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:mathml-to-latex",
+      "dependsOn": [
+        "paperdesk:@xmldom/xmldom"
+      ]
+    },
+    {
+      "ref": "paperdesk:mesa",
+      "dependsOn": [
+        "paperdesk:llvm"
+      ]
+    },
+    {
+      "ref": "paperdesk:mupdf",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:openssl-(cpython-source-dependency)",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:pyinstaller",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:pymupdf",
+      "dependsOn": [
+        "paperdesk:mupdf"
+      ]
+    },
+    {
+      "ref": "paperdesk:pyside6-essentials",
+      "dependsOn": [
+        "paperdesk:qtbase",
+        "paperdesk:qtdeclarative",
+        "paperdesk:qtimageformats",
+        "paperdesk:qtsvg",
+        "paperdesk:qttranslations",
+        "paperdesk:shiboken6"
+      ]
+    },
+    {
+      "ref": "paperdesk:qtbase",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:qtdeclarative",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:qtimageformats",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:qtsvg",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:qttranslations",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:shiboken6",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:sqlite",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:stix-two-math",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:unicodemathml",
+      "dependsOn": []
+    },
+    {
+      "ref": "paperdesk:ziafont",
+      "dependsOn": [
+        "paperdesk:dejavu-sans"
+      ]
+    },
+    {
+      "ref": "paperdesk:ziamath",
+      "dependsOn": [
+        "paperdesk:stix-two-math"
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "paperdesk"
+      ]
+    }
+  ]
+}
